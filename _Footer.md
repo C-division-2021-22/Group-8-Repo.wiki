@@ -5,3 +5,6 @@ Group mentor: Kunjan.D.Shinde sir
 |1|Abhishek Ghaniger|02FE21BCS002|Ghaniger galli,Ainapur|Singing,playing football|CS|
 |2|Sakshi Bagewadi|singing|ECE|
 |3|Aditya.U.Mulimani|02FE21BEC004|KHB Layout,Kanabargi,Belgaum|Gyming,Riding,Swimming|ECE|
+|4|Anjali .S. Dhadake|02FE21BCS010|Kokatnur|Writting,singing|CS|![1652766767194](https://user-images.githubusercontent.com/105503088/168739530-fb399ed1-af3b-4ec9-90cc-8ff918d41b0b.jpg)
+
+
