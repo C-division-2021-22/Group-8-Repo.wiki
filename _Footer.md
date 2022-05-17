@@ -1,6 +1,6 @@
  # Introduction of group C-8
 Group mentor: Kunjan.D.Shinde sir
-|s.no|names|USN no.|adress|hobbies|branch|photo|
+|S.no|Names|USN no.|Address|Hobbies|Branch|Photo|
 |----|-----|-------|------|------|-----|-----|
 |1|Abhishek Ghaniger|02FE21BCS002|Ghaniger galli,Ainapur|Singing,playing football|CS|
 |2|Sakshi Bagewadi|singing|ECE|
