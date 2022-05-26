@@ -7,6 +7,11 @@
 |3.|How big do you want the machine to be?|2X2X2 ft.|Constraint|
 |4.|What Is the budget you have decided|RS.4000|Constraint|
 |5.|Should the machine run on AC or DC supply?|AC|Function|
+|6.|Do you want the selected level to light up while dispensing?|Yes,that will be nice.|Function|
+|7.|What should be mode of carrying the machine?|There will be a handle to carry the machine.|Function|
+|8.|Do you want any voice response to given inputs?|Not necessary.|Function|
+|9.|How many drill bits should it hold?|Not more than 9.|Constrain|
+|10.|Should the drill bits be arranged in ascending or descending order?|Ascending order.|Function|
 ## **1.2 Identifying Client's Objective**
 _Step 1:Prepare a list of design objectives_
 |Sl.No.|Objectives|
