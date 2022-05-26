@@ -1,0 +1,24 @@
+# Need Statement
+## **1.1 Question and Answers**
+|Sl.No.|Questions|Answers|Objectives/Function/constraint|
+|----|----|----|----|
+|1. |What do you want the machine to do exactly?|dispense drill bits|Objective|
+|2.|Should the machine be automatic or semiautomatic?|Automatic|Objective|
+|3.|How big do you want the machine to be?|2X2X2 ft.|Constraint|
+|4.|What Is the budget you have decided|RS.4000|Constraint|
+|5.|Should the machine run on AC or DC supply?|AC|Function|
+## **1.2 Identifying Client's Objective**
+_Step 1:Prepare a list of design objectives_
+|Sl.No.|Objectives|
+|----|----|
+### Problem deifinition version 1.1:
+## **1.3 Identifying Constraints**
+_Step 2:Prepare a list of design constrints_
+|Sl.No.|Constraints|
+|----|----|
+### Problem definition version 1.2:
+## **1.4 Establish the Functions**
+_Step 3:Prepare a list of design functions_
+|Sl.No.|Functions|
+|----|----|
+### Problem definition version 1.3:
