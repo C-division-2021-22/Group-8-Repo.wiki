@@ -15,11 +15,14 @@
 |11.|should the machine operate on mains or battery?|Mains|Function|
 |12.|How many hours a day will the machine be used?|Not more than 5 hours|Function|
 |13.|Do you want walls of machine to be plastic or metal?|Plastic|Function|
-|14.|Do you want sensors switching on lights|Yes|Function|
+|14.|Do you want sensors switching on lights?|Yes|Function|
 ## **1.2 Identifying Client's Objective**
 _Step 1:Prepare a list of design objectives_
 |Sl.No.|Objectives|
 |----|----|
+|1.|The machine must be able to give out the required drill bit|
+|2.|The machine must be able to do sorting|
+|3.|The machine must be automatic| 
 ### Problem deifinition version 1.1:
 ## **1.3 Identifying Constraints**
 _Step 2:Prepare a list of design constrints_
