@@ -12,6 +12,10 @@
 |8.|Do you want any voice response to given inputs?|Not necessary.|Function|
 |9.|How many drill bits should it hold?|Not more than 9.|Constrain|
 |10.|Should the drill bits be arranged in ascending or descending order?|Ascending order.|Function|
+|11.|should the machine operate on mains or battery?|Mains|Function|
+|12.|How many hours a day will the machine be used?|Not more than 5 hours|Function|
+|13.|Do you want walls of machine to be plastic or metal?|Plastic|Function|
+|14.|Do you want sensors switching on lights|Yes|Function|
 ## **1.2 Identifying Client's Objective**
 _Step 1:Prepare a list of design objectives_
 |Sl.No.|Objectives|
