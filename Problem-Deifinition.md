@@ -18,9 +18,9 @@
 |14.|Do you want sensors switching on lights?|Yes|Function|
 |15.|Do you want keypad input or mobile app?|Keypad attached to machine|Function|
 |16.|Do you want some music to be played while dispensing?|Yes|Function|
-|17.|Do you want a lock so no one e=accesses the bits?|Yes|Function|
+|17.|Do you want a lock so that no one e=accesses the bits?|Yes|Function|
 |18.|Should the machine do the sorting?|Yes|Objective|
-|19.|What should be the empty weight of the machine?|Under 4kgs|Constraints|
+|19.|What should be the empty weight of the machine?|Under 4 kgs|Constraints|
 
 ## **1.2 Identifying Client's Objective**
 _Step 1:Prepare a list of design objectives_
