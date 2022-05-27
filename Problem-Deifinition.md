@@ -10,7 +10,7 @@
 |6.|Do you want the selected level to light up while dispensing?|Yes,that will be nice.|Function|
 |7.|What should be mode of carrying the machine?|There will be a handle to carry the machine.|Function|
 |8.|Do you want any voice response to given inputs?|Not necessary.|Function|
-|9.|How many drill bits should it hold?|Not more than 9.|Constrain|
+|9.|How many drill bits should it hold?|Not more than 9.|Constraint|
 |10.|Should the drill bits be arranged in ascending or descending order?|Ascending order.|Function|
 |11.|should the machine operate on mains or battery?|Mains|Function|
 |12.|How many hours a day will the machine be used?|Not more than 5 hours|Function|
