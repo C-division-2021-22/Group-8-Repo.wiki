@@ -49,6 +49,6 @@ _Step 3:Prepare a list of design functions_
 |4.|Bits should be arranged in ascending order|
 |5.|It should operate on mains|
 |6.|Must be able to operate for 5 hours|
-|7.|Oter shell must be of plastic|
+|7.|Outer shell must be of plastic|
 |8.|Sensor operated lights|
 ### Problem definition version 1.3:
