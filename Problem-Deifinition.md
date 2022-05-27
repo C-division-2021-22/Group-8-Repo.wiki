@@ -14,7 +14,7 @@
 |10.|Should the drill bits be arranged in ascending or descending order?|Ascending order.|Function|
 |11.|should the machine operate on mains or battery?|Mains|Function|
 |12.|How many hours a day will the machine be used?|Not more than 5 hours|Function|
-|13.|Do you want walls of machine to be plastic or metal?|Plastic|Function|
+|13.|Do you want the walls of machine to be made of  plastic or metal?|Plastic|Function|
 |14.|Do you want sensors switching on lights?|Yes|Function|
 |15.|Do you want keypad input or mobile app?|Keypad attached to machine|Function|
 |16.|Do you want some music to be played while dispensing?|Yes|Function|
