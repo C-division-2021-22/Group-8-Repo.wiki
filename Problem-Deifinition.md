@@ -33,4 +33,12 @@ _Step 2:Prepare a list of design constrints_
 _Step 3:Prepare a list of design functions_
 |Sl.No.|Functions|
 |----|----|
+|1.|Machine should run on AC supply|
+|2.|Dispensing bit should light up|
+|3.|A handle to carry it|
+|4.|Bits should be arranged in ascending order|
+|5.|It should operate on mains|
+|6.|Must be able to operate for 5 hours|
+|7.|Oter shell must be of plastic|
+|8.|Sensor operated lights|
 ### Problem definition version 1.3:
