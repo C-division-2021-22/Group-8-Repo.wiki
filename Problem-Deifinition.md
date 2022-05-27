@@ -34,6 +34,10 @@ _Step 1:Prepare a list of design objectives_
 _Step 2:Prepare a list of design constrints_
 |Sl.No.|Constraints|
 |----|----|
+|1.|Machine must be 2X2X2 ft|
+|2.|It must not cost more than RS.4000|
+|3.|Must hold 9 drill bits|
+|4.|Must not weigh more than 4kgs|
 ### Problem definition version 1.2:
 ## **1.4 Establish the Functions**
 _Step 3:Prepare a list of design functions_
