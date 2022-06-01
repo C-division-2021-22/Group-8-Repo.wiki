@@ -5,11 +5,11 @@
 |1. |What do you want the machine to do exactly?|dispense drill bits|Objective|
 |2.|Should the machine be automatic or semiautomatic?|Automatic|Objective|
 |3.|How big do you want the machine to be?|2X2X2 ft.|Constraint|
-|4.|What Is the budget you have decided|RS.4000|Constraint|
+|4.|What is the budget you have decided|RS.4000|Constraint|
 |5.|Should the machine run on AC or DC supply?|AC|Function|
-|6.|Do you want the selected level to light up while dispensing?|Yes,that will be nice.|Function|
+|6.|Do you want the selected level to light up while dispensing?|Yes,that will be fine.|Function|
 |7.|What should be mode of carrying the machine?|There will be a handle to carry the machine.|Function|
-|8.|Do you want any voice response to given inputs?|Not necessary.|Function|
+|8.|Do you want any voice response to the given inputs?|Not necessary.|Function|
 |9.|How many drill bits should it hold?|Not more than 9.|Constraint|
 |10.|Should the drill bits be arranged in ascending or descending order?|Ascending order.|Function|
 |11.|should the machine operate on mains or battery?|Mains|Function|
