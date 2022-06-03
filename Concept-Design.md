@@ -4,7 +4,7 @@
 # Establishing Means-Morphological Chart
 |**Sl.No.**|**Subfunctions**|**Means 1**|**Means 2**|**Means 3**|**Means 4**|
 |----------|------------|----------|----------|-----------|-------|---------|
-|1|Input|keypad|app on a phone|voice command|ultrasonic sensor|
+
 
 
 
