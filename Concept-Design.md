@@ -1,8 +1,17 @@
-# Establishment of Function
-## **|Sl.No.|Functions|**
-# Flowchart
+# 3.1 Establishment of Function
+|**Sl.No.**|**Functions**|
+|----------|-------------|
+|1.|Machine must function on AC supply|
+|2.|Dispensing bit must light up|
+|3.|A handle to carry the machine|
+|4.|Bits must be arranged in ascending order|
+|5.|It should operate on mains|
+|6.|Must be able to work for 5 hours continuously|
+|7.|Outer shell made of plastic|
+|8.|Sensor operated lights|
+ # 3.2 Function Tree
 ![1](https://user-images.githubusercontent.com/105492815/171823795-85430443-e69b-4bb8-b380-589a300abad9.png)
-# Establishing Means-Morphological Chart
+# 3.3 Establishing Means-Morphological Chart
 |**Sl.No.**|**Subfunctions**|**Means 1**|**Means 2**|**Means 3**|**Means 4**|
 |----------|----------------|-----------|-----------|-----------|-----------|
 |1.|Input|Keypad![keypad](https://user-images.githubusercontent.com/105492773/172392329-754eac98-435d-4509-837c-472d5475ac7a.jpg)|Phone application![apps](https://user-images.githubusercontent.com/105492773/172392552-459e09d9-90cf-4dc7-b73e-5989e199ac87.jpg)|Voice command![voice](https://user-images.githubusercontent.com/105492773/172392724-e4aaf22e-a10d-459f-8415-c665bd397c3d.jpg)|Ultrasonic sensor![ultrasonic](https://user-images.githubusercontent.com/105492773/172392828-6be8bec4-db57-4414-b141-5d84f30c8ae2.jpg)|
